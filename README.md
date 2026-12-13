@@ -8,23 +8,24 @@ Classifies a short text as positive, negative or neutral.
 
 ## Step 1 (done)
 
-Notebook: `sentiment_analysis_step1.ipynb` (run in Google Colab)
+Notebook: `01_bangla_english_sentiment_analysis.ipynb` (run in Google Colab)
 
-- Dataset: Bengali-English code-mixed sentiment dataset from Hugging Face
-- After cleaning: train 14,512 / test 1,820
-- Model: TF-IDF (1-2 grams, 20k features) + Logistic Regression
-- Test accuracy: 75.99%
+- Dataset: [asfaqur/bn_code_mix_sentiment_dataset](https://huggingface.co/datasets/asfaqur/bn_code_mix_sentiment_dataset) from Hugging Face
+- After cleaning and removing train/test overlap: train 14,432 / test 1,793
+- Model: TF-IDF (1-2 grams) + Logistic Regression, saved as one pipeline
+- Test accuracy: 74.68%
 
-Example:
-- "movie ta onek valo chilo, khub moja paisi" -> positive (0.98)
-- "service ta khub baje, ar kokhono ashbo na" -> negative (0.92)
+Examples:
+- "Ajker class ta onek bhalo chilo, really enjoyed it!" -> positive (93.85%)
+- "Ei app ta pura faltu, bar bar crash kore." -> negative (85.61%)
+- "Kalke class koytay start hobe?" -> neutral (62.75%)
 
 ## What I learned
 
-Neutral is the hardest class. "ajke weather ta normal" got predicted as negative, because neutral sentences often have no strong sentiment words.
+Neutral is the hardest class. Also, removing duplicate texts that appear in both train and test matters — otherwise the accuracy looks better than it really is.
 
 ## TODO
 
 - [ ] Web app (type text, get sentiment + confidence)
 - [ ] Live demo
-- [ ] Try Bangla script text too, not only Roman Bangla
+- [ ] Try character n-grams for spelling variations (bhalo / valo / vlo)
