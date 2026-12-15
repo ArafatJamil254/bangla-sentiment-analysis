@@ -119,7 +119,7 @@ def main():
         }
         </style>
         <h1 class="app-title">Bangla Sentiment</h1>
-        <p class="app-subtitle">TF-IDF + Logistic Regression &middot; Test accuracy 74.68%</p>
+        <p class="app-subtitle">TF-IDF + Logistic Regression &middot; Test accuracy 76.63%</p>
         """,
         unsafe_allow_html=True,
     )

@@ -13,7 +13,7 @@ Notebook: `01_bangla_english_sentiment_analysis.ipynb` (run in Google Colab)
 - Dataset: [asfaqur/bn_code_mix_sentiment_dataset](https://huggingface.co/datasets/asfaqur/bn_code_mix_sentiment_dataset) from Hugging Face
 - After cleaning and removing train/test overlap: train 14,432 / test 1,793
 - Model: TF-IDF (1-2 grams) + Logistic Regression, saved as one pipeline
-- Test accuracy: 74.68%
+- Test accuracy: 76.63% (word + character TF-IDF)
 
 Examples:
 - "Ajker class ta onek bhalo chilo, really enjoyed it!" -> positive (93.85%)
@@ -32,4 +32,4 @@ Run locally: `streamlit run streamlit_app.py`
 
 ## TODO
 
-- [ ] Try character n-grams for spelling variations (bhalo / valo / vlo)
+- [x] Character n-grams: 74.68% -> 76.63%
