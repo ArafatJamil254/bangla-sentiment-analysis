@@ -24,8 +24,12 @@ Examples:
 
 Neutral is the hardest class. Also, removing duplicate texts that appear in both train and test matters — otherwise the accuracy looks better than it really is.
 
+## Web app
+
+Live demo: https://bangla-sentiment-arafat254.streamlit.app/
+
+Run locally: `streamlit run streamlit_app.py`
+
 ## TODO
 
-- [ ] Web app (type text, get sentiment + confidence)
-- [ ] Live demo
 - [ ] Try character n-grams for spelling variations (bhalo / valo / vlo)
